@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this skill or CLI toolkit in your research workflow, please cite it as below."
+type: software
+title: "Academic Prose De-AI: Bilingual HoloCadence-1D Surgical Repair, DualScaleWMBE Working-Memory Bridging, and Gate-0 Fact Conservation"
+version: "2.3.0"
+date-released: "2026-12-10"
+license: MIT
+repository-code: "https://github.com/chengqing198-lang/academic-prose-deai"
+url: "https://github.com/chengqing198-lang/academic-prose-deai"
+abstract: "Bilingual (English, Chinese, and ZH-EN) academic manuscript prose audit and surgical repair toolkit aligned with HoloCadence-1D v2.2.0, DualScaleWMBE v1 working-memory bridging, anti-scaffolding/anti-HARKing linting, and Gate-0 numerical/unit/citation conservation."
+authors:
+  - family-names: "Wang"
+    given-names: "Chenchen"
+    orcid: "https://orcid.org/0009-0005-4884-3861"
+    affiliation: "Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences; University of Chinese Academy of Sciences"
+keywords:
+  - academic-writing
+  - scientific-prose
+  - holocadence-1d
+  - working-memory
+  - fact-conservation
+  - bilingual-nlp
+  - agent-skill
